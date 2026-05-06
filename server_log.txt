@@ -1,0 +1,27 @@
+[12:06:10] + Conectado: Alice  |  Usuarios activos: ['Alice']
+[12:06:10] + Conectado: Bob  |  Usuarios activos: ['Alice', 'Bob']
+[12:06:10] + Conectado: Carlos  |  Usuarios activos: ['Alice', 'Bob', 'Carlos']
+[12:06:10] [MSG] Alice -> Bob: Hola Bob! 👋 Soy Alice.
+[12:06:10] [MSG] Bob -> Alice: Hola Alice! Todo bien por acá.
+[12:06:10] [BROADCAST] Carlos -> TODOS: ¡Hola a todos! 🎉
+[12:06:11] [FILE] Alice -> Bob: reporte.txt (1850 bytes)
+[12:06:11] - Desconectado: Alice  |  Usuarios activos: ['Bob', 'Carlos']
+[12:06:11] - Desconectado: Carlos  |  Usuarios activos: []
+s']
+[12:07:06] + Conectado: Alice  |  Usuarios activos: ['Alice']
+[12:07:06] + Conectado: Bob  |  Usuarios activos: ['Alice', 'Bob']
+[12:07:06] + Conectado: Carlos  |  Usuarios activos: ['Alice', 'Bob', 'Carlos']
+[12:07:06] [MSG] Alice -> Bob: Hola Bob! 👋 Soy Alice.
+[12:07:06] [MSG] Bob -> Alice: Hola Alice! Todo bien por acá.
+[12:07:06] [BROADCAST] Carlos -> TODOS: ¡Hola a todos! 🎉
+[12:07:07] [FILE] Alice -> Bob: reporte.txt (1850 bytes)
+[12:07:07] - Desconectado: Alice  |  Usuarios activos: ['Bob', 'Carlos']
+[12:07:07] - Desconectado: Bob  |  Usuarios activos: ['Carlos']
+[12:07:07] - Desconectado: Carlos  |  Usuarios activos: []
+[12:08:05] Middleware escuchando en 0.0.0.0:5555
+[12:08:57] + Conectado: Matias  |  Usuarios activos: ['Matias']
+[12:09:18] + Conectado: Brayan  |  Usuarios activos: ['Matias', 'Brayan']
+[12:09:45] [MSG] Matias -> Brayan: hola
+[12:10:00] [MSG] Brayan -> Matias: Hola, que tal?
+[12:10:13] - Desconectado: Matias  |  Usuarios activos: ['Brayan']
+[12:10:13] - Desconectado: Brayan  |  Usuarios activos: []
